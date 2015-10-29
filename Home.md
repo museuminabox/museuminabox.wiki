@@ -6,8 +6,8 @@ Welcome to the museuminabox wiki!
 * Virginia Woolf
 * 
 
-### London Statues of Women
-* Tiger from Horseman
+### Masks
+* Tiger (and more) from Horniman
 * xyz from Science Museum/Wellcome
 * abc from British Museum?
 * def from Te Papa, New Zealand?
