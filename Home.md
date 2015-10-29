@@ -13,3 +13,4 @@ Welcome to the museuminabox wiki!
 * def from Te Papa, New Zealand?
 * hij from National Mask Museum of Korea?
 * Killer Whale Hat from Smithsonian Museum of Natural History - http://3d.si.edu/explorer?modelid=392
+* Mascara funeraria de Calakmul Mexico Anthropology Museum https://sketchfab.com/models/bc94c31cb1484dc58e17b20eccf5c923
